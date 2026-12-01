@@ -115,7 +115,7 @@ jobs:
           ref: ${{ inputs.ref }}
 
       - name: Setup Environment
-        uses: astral-sh/setup-uv@v10.0.0
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           version: latest-known
           enable-cache: true
@@ -177,7 +177,7 @@ jobs:
           ref: ${{ inputs.ref }}
 
       - name: Setup Environment
-        uses: astral-sh/setup-uv@v10.0.0
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           version: latest-known
           enable-cache: true
@@ -762,7 +762,7 @@ jobs:
           ref: ${{ inputs.ref }}
 
       - name: Setup Environment
-        uses: astral-sh/setup-uv@v10.0.0
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           version: latest-known
           python-version: "3.13"
